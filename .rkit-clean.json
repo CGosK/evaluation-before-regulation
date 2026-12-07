@@ -1,0 +1,29 @@
+{
+  "allow": [
+    {
+      "path": "**/usage.jsonl",
+      "label": "token or cost counts",
+      "reason": "per-call thinking-token counts: a research measurement the READMEs report (thinking on X% of calls, median N); account token and cost fields were removed"
+    },
+    {
+      "path": "followup/out/*.json",
+      "label": "token or cost counts",
+      "reason": "median thinking tokens per model, a research result computed from the usage logs"
+    },
+    {
+      "path": "src/agents/llm_providers.py",
+      "label": "token or cost counts",
+      "reason": "the stub model logs fake usage (60 tokens, cost from STUB_COST_USD) for offline tests"
+    },
+    {
+      "path": "**/environment_history.parquet",
+      "label": "unreadable",
+      "reason": "game histories (prices, quantities, profits per round) written by the simulation; the check has no parquet reader"
+    },
+    {
+      "path": "data/results/all_experiments.parquet",
+      "label": "unreadable",
+      "reason": "the 210 Mistral games' results table (predates the sprint); the check has no parquet reader"
+    }
+  ]
+}

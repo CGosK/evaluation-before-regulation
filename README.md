@@ -106,7 +106,8 @@ platform's own random choices, such as which firm a forced round holds.
 
 - `data/results/all_experiments.parquet`: the 210 Mistral games (predates the sprint).
 - `succession/runs/frontier/<model>/`: the forced-cut and removal arms, one JSON line per firm-round
-  (`<state>_<arm>.jsonl`), with `usage.jsonl` logging every call's tokens and cost.
+  (`<state>_<arm>.jsonl`), with `usage.jsonl` logging each call's model, effort, stop reason, turns and thinking tokens (the account's
+  token and cost fields were removed before publication).
 - `succession/runs/screen/`, `prevention45/`, `prevention45_4firm/`: the Haiku 4.5 prevention games
   (`games/<run>/results.json`, `metadata.json`), with run logs and usage logs.
 - `succession/runs/prevention/`: the Haiku 5.5 games of Appendix C.
